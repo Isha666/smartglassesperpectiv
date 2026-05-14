@@ -1,0 +1,2 @@
+# TEMPORARY — replace best.pt with standard model for demo
+model_signs = torch.hub.load('ultralytics/yolov5', 'yolov5s', pretrained=True)
